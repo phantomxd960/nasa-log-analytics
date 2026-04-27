@@ -1,0 +1,5 @@
+.dist/
+metastore_db/
+derby.log
+*.pdf
+*.log
